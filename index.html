@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101923">
+<meta name="description" content="Connect with Holy Ghost Impact Ministries in Bellevue, Washington.">
+<title>Holy Ghost Impact Ministries | Connect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<style>
+:root{--navy:#101923;--panel:#172431;--gold:#d7b879;--cream:#f5f0e6;--muted:#b8c0c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#34404a 0%,var(--navy) 55%);color:var(--cream);font-family:'DM Sans',sans-serif;min-height:100vh}
+main{width:min(100% - 32px,560px);margin:0 auto;padding:52px 0 34px}.brand{text-align:center}.monogram{width:66px;height:66px;margin:0 auto 19px;border:1px solid #b9985d;border-radius:50%;display:grid;place-items:center;color:var(--gold);font:600 27px 'Cormorant Garamond',serif;letter-spacing:1px}.eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:700}.brand h1{font:600 clamp(27px,7vw,39px)/1.05 'Cormorant Garamond',serif;letter-spacing:1.2px;margin:12px 0 7px}.rule{width:62px;height:1px;background:var(--gold);margin:19px auto 22px}.welcome{font:600 42px 'Cormorant Garamond',serif;margin:0}.tagline{color:var(--muted);font-size:13px;line-height:1.7;margin:8px auto 30px;max-width:360px}.links{display:grid;gap:12px}.link{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--cream);background:linear-gradient(110deg,#1c2b39,#17232e);border:1px solid #34424d;border-radius:12px;padding:17px 19px;transition:.2s}.link:hover{transform:translateY(-2px);border-color:var(--gold);background:#223241}.link strong{font-size:14px;font-weight:600}.link small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.arrow{color:var(--gold);font-size:20px}.visit{margin-top:30px;text-align:center;border-top:1px solid #34414a;padding-top:24px}.visit h2{font:600 24px 'Cormorant Garamond',serif;color:var(--gold);margin:0 0 8px}.visit p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}.qrbox{margin:28px auto 0;background:#f9f7f0;color:#17212b;border-radius:14px;padding:17px;width:max-content;max-width:100%;text-align:center}.qrbox h3{font:600 21px 'Cormorant Garamond',serif;margin:0 0 10px}.qrbox p{font-size:10px;color:#59636b;margin:9px 0 0}.qr{display:grid;place-items:center;min-width:180px;min-height:180px}.qr canvas,.qr img{max-width:100%;height:auto!important}.qr-note{font-size:10px;color:#6b747b;margin-top:8px}footer{text-align:center;color:#89939b;font-size:10px;letter-spacing:1.4px;margin-top:28px}
+@media(min-width:600px){main{padding-top:65px}}
+</style>
+</head>
+<body>
+<main>
+<header class="brand">
+<div class="monogram" aria-hidden="true">HG</div>
+<div class="eyebrow">HOLY GHOST</div>
+<h1>IMPACT MINISTRIES</h1>
+<div class="rule"></div>
+<p class="welcome">Welcome Home.</p>
+<p class="tagline">A place to encounter God, grow in faith, and connect with a community centered on Jesus Christ.</p>
+</header>
+<nav class="links" aria-label="Connect with Holy Ghost Impact Ministries">
+<a class="link" href="https://holyghostimpactministries.com" target="_blank" rel="noopener"><span><strong>Official Website</strong><small>Learn more about our ministry</small></span><span class="arrow">↗</span></a>
+<a class="link" href="https://www.instagram.com/holy_ghost_impact_ministries/" target="_blank" rel="noopener"><span><strong>Instagram</strong><small>Follow ministry updates and moments</small></span><span class="arrow">↗</span></a>
+<a class="link" href="https://chat.whatsapp.com/IEhleLQ6ggY2LYVkanNDmu" target="_blank" rel="noopener"><span><strong>WhatsApp Community</strong><small>Connect with our church community</small></span><span class="arrow">↗</span></a>
+</nav>
+<section class="visit">
+<h2>Join Us in Bellevue</h2>
+<p>Sunday Worship · Wednesday Bible Study<br>14632 SE Eastgate Way, Bellevue, WA 98007</p>
+</section>
+<section class="qrbox" aria-label="QR code for this page">
+<h3>Stay Connected</h3>
+<div id="qrcode" class="qr" role="img" aria-label="QR code linking to this ministry page"></div>
+<div class="qr-note">Scan to access all ministry links</div>
+</section>
+<footer>ZECHARIAH 4:6 · NOT BY MIGHT, NOR BY POWER</footer>
+</main>
+<script>
+window.addEventListener('load',function(){
+ const target=window.location.href.split('#')[0];
+ const node=document.getElementById('qrcode');
+ if(window.QRCode){new QRCode(node,{text:target,width:180,height:180,colorDark:'#101923',colorLight:'#f9f7f0',correctLevel:QRCode.CorrectLevel.H});}
+ else {node.textContent='QR code will appear when the page is online.';}
+});
+</script>
+</body></html>
